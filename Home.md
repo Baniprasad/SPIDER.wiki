@@ -32,7 +32,7 @@ abdomen, and joined by a small, cylindrical pedicel.
 #
 4.Unlike insects, spiders do not have antennae.
 #
-5. Except most primitive group “Mesothelae” spiders have the most
+5.Except most primitive group “Mesothelae” spiders have the most
 centralized nervous system of all arthopods, as all their ganglia are fused into
 one mass in the cephalothorax.
 #
