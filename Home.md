@@ -1,8 +1,8 @@
 Welcome to the SPIDER wiki!
 
 **Summer Internship Report**
-By - Bani Prasad Swain
-Guide - Dr. Priya Iyer and Nitin 
+By - Bani Prasad Swain ;
+Guide - Dr. Priya Iyer and Nitin Saxena
 
 **Introduction:-**
 #
