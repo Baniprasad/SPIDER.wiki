@@ -261,52 +261,73 @@ SSD, and what traits may these be correlated with?
 
 #
 **Reference:-**
+#
 1-"Dictionary of Human Evolution and Biology". Human-biology.key-spot.ru.
 Retrieved 3 November 2017.
+#
 2-Hormiga, G., Scharff, N., & Coddington, J. A. (2000). The phylogenetic basis
 of sexual size dimorphism in orb-weaving spiders (Araneae, Orbiculariae).
 Systematic biology, 49(3), 435-462.
+#
 3-Felsenstein, J. (1985). Phylogenies and the comparative method. The
 American Naturalist, 125(1), 1-15.
+#
 4-Cheng, R. C., & Kuntner, M. (2014). Phylogeny suggests nondirectional and
 isometric evolution of sexual size dimorphism in argiopine spiders. Evolution,
 68(10), 2861-2872.
+#
 5-Kuntner, M., & Elgar, M. A. (2014). Evolution and maintenance of sexual size
 dimorphism: aligning phylogenetic and experimental evidence. Frontiers in
 Ecology and Evolution, 2, 26.
+#
 6-Robinson, M. H., & Robinson, B. (1976). Discrimination between prey types:
 an innate component of the predatory behaviour of araneid spiders.
 Zeitschrift für Tierpsychologie, 41(3), 266-276.
+#
 7.Farris, J. S. (1970). Methods for computing Wagner trees. Systematic
 Biology, 19(1), 83-92.
+#
 8.Maddison, W. P. (1991). Squared-change parsimony reconstructions of
 ancestral states for continuous-valued characters on a phylogenetic tree.
 Systematic Biology, 40(3), 304-314.
+#
 9.”ape” package in “R”
+#
 10.Pagel, Mark; Meade, Andrew; Barker, Daniel (2004). "Bayesian Estimation
 of Ancestral Character States on Phylogenies". Systematic Biology. 53 (5):
 673–684.
+#
 11.WSC (World Spider Catalog) https://wsc.nmbe.ch/
+#
 12- Vollrath, F., & Parker, G. A. (1992). Sexual dimorphism and distorted sex
 ratios in spiders. Nature, 360(6400), 156.
+#
 13-Pagel M.1999. Infering the historical patterens of biological evolution.
 Nature 401:877-884
+#
 14-Blomberg, S. P., Garland, T., & Ives, A. R. (2003). Testing for phylogenetic
 signal in comparative data: behavioral traits are more labile. Evolution, 57(4),
 717-745.
+#
 15- Head, G. (1995). Selection on fecundity and variation in the degree of
 sexual size dimorphism among spider species (class Araneae). Evolution,
 49(4), 776-781.
+#
 16- Prenter, J., Elwood, R. W., & Montgomery, W. I. (1999). Sexual size
 dimorphism and reproductive investment by female spiders: a comparative
 analysis. Evolution, 53(6), 1987-1994.
+#
 18.Elgar, M. A. (1991). Sexual cannibalism, size dimorphism, and courtship
 behavior in orb‐weaving spiders (Araneidae). Evolution, 45(2), 444-448.
+#
 19. Moya‐Laraño, J., Halaj, J., & Wise, D. H. (2002). Climbing to reach females:
 Romeo should be small. Evolution, 56(2), 420-425.
+#
 20. Riceland Spiders of South and Southeast Asia by A T Barrion & J A
 Litsinger
+#
 21. How to know the Spiders by B J Kaston
+#
 22. Fauna of India 1982 by Tikader
 #
 23.Spider Families of the World by R. Jocque and A S Dippenaar-Schoeman
