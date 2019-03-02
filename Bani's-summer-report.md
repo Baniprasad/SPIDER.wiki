@@ -66,13 +66,60 @@ We tried to replicate the results of Cheng & Kuntner,2014[4]. So we used the sam
 
 Results:-
 
-For Maximum Parsimony analysis, we ran the nexus file provided in appendix of Cheng & Kuntner,2014 [4] in Mesquite. We did Wagner parsimony in addition to squared change (mentioned in Cheng & Kuntner,2014). Followings are results of Wagner parsimony for Female Body Length (FBL), Male Body Length (MBL) and Sexual Size Dimorphism (SSD) in 3 trees (T1. Maximum Likelihood T2. Ultrametric tree and T3. Bayesian tree ) from same sequence data.
+For Maximum Parsimony analysis, we ran the nexus file provided in the appendix of Cheng & Kuntner,2014 [4] in Mesquite. We did Wagner parsimony in addition to squared change (mentioned in Cheng & Kuntner,2014). Followings are results of Wagner parsimony for Female Body Length (FBL), Male Body Length (MBL) and Sexual Size Dimorphism (SSD) in 3 trees (T1. Maximum Likelihood T2. Ultrametric tree and T3. Bayesian tree ) from same sequence data.
 
-{IMAGE OF RESULTS}
+For FBL Wagner/Linear Parsimony:- 
+(For T2 = https://drive.google.com/open?id=1bmTQh60ZI3kYnfKjxLo098as1aFaCzun)
+(For T3 = https://drive.google.com/open?id=1lfAnMsDr-DPK5Qie1l6fP-2iZK33ISre)
 
+For MBL Wagner/Linear Parsimony:-
+(For T2 = https://drive.google.com/open?id=103mGl3DKtKuCsTS15HGIcv9yGoxiLmGj)
+(For T3 = https://drive.google.com/open?id=1slH6RBX_KHp5vD2pnRvf2TQuvLW9Tulg)
+
+For SSD Wagner/Linear Parsimony:-
+(For T2 = https://drive.google.com/open?id=1FD18mg759mQ41HFZ3IQ-Zpp6KSy91xCm)
+(For T3 = https://drive.google.com/open?id=1rR-E1v5lxqp7r74WSLiygwDwbxHaIbQ1)
+
+Followings are results of Squared change parsimony for Female Body Length
+(FBL), Male Body Length (MBL) and Sexual Size Dimorphism (SSD) in 3 trees
+(T1.Maximum Likelihood T2. Ultrametric tree and T3.Bayesian tree ) from
+same sequence data.
+
+For FBL Squared Change Parsimony:-
+(For T2 = https://drive.google.com/open?id=1XJyllaUsU71XSDmFpYG1_R1td3FPVaIh)
+(For T3 = https://drive.google.com/open?id=1QxF1BPfiMeiofDaL_1JHeG7Uir-vCfsV)
+
+For MBL Squared Change Parsimony:-
+(For T2 = https://drive.google.com/open?id=11XA7vGJsNkogQolQp5t9-zQZsvjpFNpC)
+(For T3 = https://drive.google.com/open?id=1YG2j7gSAyw3CQLgVevy56Se9g3TqRviz)
+
+For SSD Squared Change Parsimony:-
+(For T2 = https://drive.google.com/open?id=1fThwKCA8EC6bfOJymGYovWEG7VMi9b3-)
+(For T3 = https://drive.google.com/open?id=1_v54ggIypuUoeq3ZGKpO9mnVhZASHUb4)
+
+FOR Color Reference(for both linear and Squared change):-
+For FBL = https://drive.google.com/open?id=1_hpCd1Vr_oG_Y_NO3nSCmqS8Fwz4fRSr
+
+For MBL = https://drive.google.com/open?id=1TnWkZbF8AgDC381r3EqSxySB5RssDW6j
+
+For SSD = https://drive.google.com/open?id=1huBUv39HVix7XY1IOg1tOMh1r_D7glwW
+
+Ancestral Character State Reconstruction using BM Model:-
+
+For Female Body Size using the Bayesian tree:- https://drive.google.com/open?id=1piXqr3oiJMl3yOmEmTb7DdR7sWmRuSUa
+
+For Male Body Size using the Bayesian tree:- https://drive.google.com/open?id=1JXloOigDLXIiid0CIpQ9XrMY3GqM3dOT
+
+For Sexual Size Dimorphism(SSD) using the Bayesian tree:- https://drive.google.com/open?id=1tapXWLi2pNikCCRb2Fm-_oWN9b_a0Adl
+
+Values for each state ( ancestral) are mentioned at each node.
+
+For results of fitting various evolutionary models:-
+https://drive.google.com/open?id=1pjAG4XW0oDPcDnDQ3cF1Mv2HfXyY83Ra
+ 
 Discussion:-
 
-From Parsimony reconstruction in Mesquite and ML reconstruction in “R” we can say that SSD originated earlier than diversification of Argiope and related clade (Gea, Neogea, Cyrtophora). So in order to detect the origin of SSD for this clade we need to go to back further in time in the phylogenetic tree. From same parsimony reconstruction in Mesquite and ML reconstruction in “R” we can say that female size was initially large: in more recent clades, it both decreases and increases in size. So no particular trend is observed. From same parsimony reconstruction, in Mesquite and ML reconstruction in “R” we can say that male body size was smaller as compared to female body size. But in more derived clades, it both increases and decreases (in few cases). So here also, no trend is observed. We are getting the same result when we do ML reconstruction using BM in “R”. But due to lack of time, we can’t complete other analyses like Trend and OU. But this will be our first step in the future: to complete analyses using other models like OU and Trend.
+From Parsimony reconstruction in Mesquite and ML reconstruction in “R”, we can say that SSD originated earlier than diversification of Argiope and related clade (Gea, Neogea, Cyrtophora). So in order to detect the origin of SSD for this clade, we need to go to back further in time in the phylogenetic tree. From same parsimony reconstruction in Mesquite and ML reconstruction in “R” we can say that female size was initially large: in more recent clades, it both decreases and increases in size. So no particular trend is observed. From same parsimony reconstruction, in Mesquite and ML reconstruction in “R”, we can say that male body size was smaller as compared to female body size. But in more derived clades, it both increases and decreases (in few cases). So here also, no trend is observed. We are getting the same result when we do ML reconstruction using BM in “R”. But due to lack of time, we can’t complete other analyses like Trend and OU. But this will be our first step in the future: to complete analyses using other models like OU and Trend.
 
 From the fitContinuous analysis we can infer that for almost all models mentioned (above tables), the values obtained for log-likelihood and AIC are mostly equal or close enough. Hence, we can’t discard the BM model: as both ML and parsimony analysis do not have much better likelihood and AIC values than BM (formal analysis yet to be done).
 
