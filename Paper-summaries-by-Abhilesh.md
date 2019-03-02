@@ -1,12 +1,12 @@
-**Males in extremely size dimorphic spider species considered dwarfs **(Elgar, Ghaffar & Read 1990; Main 1990; Vollrath and Parker 1992)
+Males in extremely size dimorphic spider species considered dwarfs (Elgar, Ghaffar & Read 1990; Main 1990; Vollrath and Parker 1992)
 
-    * Vollrath and Parker: Sexual Dimorphism and distorted sex ratios in spiders (Nature, 1992)
-*         Worked on Nephila clavipes, exhibited low population densities
-*         Differences in Female and Male adult lifestyles : SSD more pronounced in species with sedentary females, highly active roving males
-*         Differential adult mortality : High adult male mortality causes a female biased sex ratio which implies reduced male - male competition, which in turn implies large male size not necessarily preferred. (Larger males have greater reproductive advantage when the intrasexual competition is more)
-*         Solitary, Sedentary animals also evolve low population densities so as to induce high search costs
-*         Male size reduction was mostly due to high mortality and Scramble competition (Cases in which animals have to share a limited resource but there is no way an individual can limit the access of that resource to other individuals)
-*         Treated the species as independent data points and neglected the phylogenetic relationships between them
+     Vollrath and Parker: Sexual Dimorphism and distorted sex ratios in spiders (Nature, 1992)
+         Worked on Nephila clavipes, exhibited low population densities
+         Differences in Female and Male adult lifestyles : SSD more pronounced in species with sedentary females, highly active roving males
+         Differential adult mortality : High adult male mortality causes a female biased sex ratio which implies reduced male - male competition, which in turn implies large male size not necessarily preferred. (Larger males have greater reproductive advantage when the intrasexual competition is more)
+         Solitary, Sedentary animals also evolve low population densities so as to induce high search costs
+         Male size reduction was mostly due to high mortality and Scramble competition (Cases in which animals have to share a limited resource but there is no way an individual can limit the access of that resource to other individuals)
+         Treated the species as independent data points and neglected the phylogenetic relationships between them
 
 Challenges to the dwarf male theory by reconstruction of ancestral sizes (Coddington, Hormiga & Schaff 1997; Hormiga et. al. 2000)
 
