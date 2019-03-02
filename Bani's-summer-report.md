@@ -165,12 +165,12 @@ Reference:-
 
 18.Elgar, M. A. (1991). Sexual cannibalism, size dimorphism, and courtship behavior in orb‐weaving spiders (Araneidae). Evolution, 45(2), 444-448.
 
-    Moya‐Laraño, J., Halaj, J., & Wise, D. H. (2002). Climbing to reach females: Romeo should be small. Evolution, 56(2), 420-425.
+19.Moya‐Laraño, J., Halaj, J., & Wise, D. H. (2002). Climbing to reach females: Romeo should be small. Evolution, 56(2), 420-425.
 
-    Riceland Spiders of South and Southeast Asia by A T Barrion & J A Litsinger
+20.Riceland Spiders of South and Southeast Asia by A T Barrion & J A Litsinger
 
-    How to know the Spiders by B J Kaston
+21.How to know the Spiders by B J Kaston
 
-    Fauna of India 1982 by Tikader
+22.Fauna of India 1982 by Tikader
 
 23.Spider Families of the World by R. Jocque and A S Dippenaar-Schoeman
