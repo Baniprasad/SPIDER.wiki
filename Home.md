@@ -3,9 +3,9 @@
 **Welcome to the SPIDER wiki!**
 
 See 'Pages' for the following:
-1. Bani's summer project report
-2. Abhilesh's notes on summaries of papers
-
+2. Bani's summer project report
+3. Abhilesh's notes on summaries of papers
+4. Phylogeny Procedure
 
 
 **Introduction to the project and questions:**
