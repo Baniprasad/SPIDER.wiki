@@ -23,5 +23,5 @@ For building a concatenated tree:-
 2. Then similar steps followed as mentioned above to generate the concatenated tree. 
 
 Questions/Doubts: -
-1.Why we are using Clustal W and why gap opening/gap extension penalty ratio is 24/8?
-2.Why we are using the 'GTR substitution model' over others?
+1. Why we are using Clustal W and why gap opening/gap extension penalty ratio is 24/8?
+2. Why we are using the 'GTR substitution model' over others?
