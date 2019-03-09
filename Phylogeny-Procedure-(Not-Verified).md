@@ -21,3 +21,7 @@ For building Individual gene tree:-
 For building a concatenated tree:-
 1. All aligned sequence for same species of different genes placed in the same order(in .txt file or .fasta) for all species and export that file to .fasta format. 
 2. Then similar steps followed as mentioned above to generate the concatenated tree. 
+
+Questions/Doubts: -
+1.Why we are using Clustal W and why gap opening/gap extension penalty ratio is 24/8?
+2.Why we are using the 'GTR substitution model' over others?
