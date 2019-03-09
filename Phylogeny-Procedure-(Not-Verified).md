@@ -1,10 +1,10 @@
 Here We tried to build a phylogeny of Spider. First to compare our methods we build Argiopine phylogeny which is already published(cheng_&_kunter,2014) so that we can validate our methodology.
 
 Name of Gene Sequence collected are:-
-1.COI=Cytochrome oxidase 1 (mitochondrial)
-2.COII=Cytochrome oxidase 2 (mitochondrial)
-3.H3A= Histone H3 ()
-4.28S= 28S rRNA genes (nuclear)
+1. COI=Cytochrome oxidase 1 (mitochondrial)
+2. COII=Cytochrome oxidase 2 (mitochondrial)
+3. H3A= Histone H3 ()
+4. 28S= 28S rRNA genes (nuclear)
 
 Procedure : -
 For building Individual gene tree:-
