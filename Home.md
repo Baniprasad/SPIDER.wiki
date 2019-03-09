@@ -1,12 +1,12 @@
 
 ***
-Welcome to the SPIDER wiki!
+**Welcome to the SPIDER wiki!**
 
 See 'Pages' for the following:
 1. Bani's summer project report
 2. Abhilesh's notes on summaries of papers
 
-Introduction to the project and questions:
+**Introduction to the project and questions:**
 
 We know that there are few spider clades like Nephila, Argiope and Thomasidae which have extreme sexual size dimorphism (SSD)-- the mature female is many times larger than the mature male.
 In most other clades, either the sexual size dimorphism is slight or absent (see paper...). Hence we infer that SSD is derived in spiders.
