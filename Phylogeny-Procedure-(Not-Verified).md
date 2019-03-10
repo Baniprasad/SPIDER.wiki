@@ -1,6 +1,6 @@
 Here we are learning procedures to build phylogenies of spider clades. 
 
-First to compare our methods we build Argiopine phylogeny which is already published(Cheng & Kunter,2014) so that we can validate our methodology.
+First, to compare our methods, we built Argiopine phylogeny from gene sequences collected from NCBI. We compare the tree generated with that published(Cheng & Kunter,2014) so that we can validate our methodology.
 
 Name of Gene Sequence collected are:-
 1. COI=Cytochrome oxidase 1 (mitochondrial)
