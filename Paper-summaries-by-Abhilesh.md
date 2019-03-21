@@ -1,49 +1,61 @@
-Males in extremely size dimorphic spider species considered dwarfs (Elgar, Ghaffar & Read 1990; Main 1990; Vollrath and Parker 1992)
+_**Males in extremely size dimorphic spider species considered dwarfs (Elgar, Ghaffar & Read 1990; Main 1990; Vollrath and Parker 1992)**_
 
-     Vollrath and Parker: Sexual Dimorphism and distorted sex ratios in spiders (Nature, 1992)
-         Worked on Nephila clavipes, exhibited low population densities
-         Differences in Female and Male adult lifestyles : SSD more pronounced in species with sedentary females, highly active roving males
-         Differential adult mortality : High adult male mortality causes a female biased sex ratio which implies reduced male - male competition, which in turn implies large male size not necessarily preferred. (Larger males have greater reproductive advantage when the intrasexual competition is more)
-         Solitary, Sedentary animals also evolve low population densities so as to induce high search costs
-         Male size reduction was mostly due to high mortality and Scramble competition (Cases in which animals have to share a limited resource but there is no way an individual can limit the access of that resource to other individuals)
-         Treated the species as independent data points and neglected the phylogenetic relationships between them
+**Vollrath and Parker: Sexual Dimorphism and distorted sex ratios in spiders (Nature, 1992)**
+ 
+* Worked on Nephila clavipes, exhibited low population densities
+* Differences in Female and Male adult lifestyles : SSD more pronounced in species with sedentary females, highly active roving males
+* Differential adult mortality : High adult male mortality causes a female biased sex ratio which implies reduced male - male competition, which in turn implies large male size not necessarily preferred. (Larger males have greater reproductive advantage when the intrasexual competition is more)
+* Solitary, Sedentary animals also evolve low population densities so as to induce high search costs
+* Male size reduction was mostly due to high mortality and Scramble competition (Cases in which animals have to share a limited resource but there is no way an individual can limit the access of that resource to other individuals)
+* Treated the species as independent data points and neglected the phylogenetic relationships between them
 
-Challenges to the dwarf male theory by reconstruction of ancestral sizes (Coddington, Hormiga & Schaff 1997; Hormiga et. al. 2000)
+***
 
-    Coddington, Hormiga & Schaff : Giant female or Dwarf male spiders? (Scientific correspondence, Nature, 1997)
-        Suggest that Male size remained more or less same throughout Evolution.
-        Females seem to take more moults to mature than their monomorphic ancestors.
-        Did phylogenetic analysis and found that there is no definitive evidence about the males maturing in fewer molts than their ancestors but females do take more moults to mature than their ancestors.
-        Changes in male and female size are substantially decoupled
-        Most of these dimorphic genera are very close relatives, indicating simple inheritance from a common ancestor.
+_**Challenges to the dwarf male theory by reconstruction of ancestral sizes (Coddington, Hormiga & Schaff 1997; Hormiga et. al. 2000)**_
 
-Challenges to the dwarf male theory by comparative studies (Head 1995; Prenter, Elwood & Montgomery 1999)
+**Coddington, Hormiga & Schaff : Giant female or Dwarf male spiders? (Scientific correspondence, Nature, 1997)**
+        
+* Suggest that Male size remained more or less same throughout Evolution.
+* Females seem to take more moults to mature than their monomorphic ancestors.
+* Did phylogenetic analysis and found that there is no definitive evidence about the males maturing in fewer molts than their ancestors but females do take more moults to mature than their ancestors.
+* Changes in male and female size are substantially decoupled
+* Most of these dimorphic genera are very close relatives, indicating simple inheritance from a common ancestor.
 
-    Prenter, Elwood & Montgomery: Sexual Size Dimorphism and Reproductive Investment by Female Spiders : A Comparative Study (Evolution, 1999)
-        Used comparative data on male and female size and clutch size from available literature.
-        Carapace length used as a measure of size. Data from species from geographically disparate ranges was compared.
-        Fecundity is measured as clutch size because egg size - number trade-offs appear to be uncommon.
-        Autocorrelation occured mostly at the genus and the family level and was significant for size and reproductive variables.
-        Male size and Female size were significantly and positively associated.
-        Female size and Clutch size were also significantly and positively associated.
-        Male size and Clutch size were also significantly and positively associated.
-        The index of sexual dimorphism was significantly and positively related to clutch size.
-        Got RMA slope of Log Female on Log Male size to be greater than (but not significantly) one. This was not indicative that variation in the female size is the cause of the dimorphism. However, comparison of contrast scores does. (Could not make much sense of what they were saying here. What does having greater contrasts imply?)
-        (#could not understand why a relative ratio could help in larger clutch size? The female size grows for fecundity advantage and then the male size grows as correlated evolution.
-        This correlation between female size and clutch size may be different for spiders with different foraging strategies and may infact be mediated by those.
+***
+
+_**Challenges to the dwarf male theory by comparative studies (Head 1995; Prenter, Elwood & Montgomery 1999)**_
+
+**Prenter, Elwood & Montgomery: Sexual Size Dimorphism and Reproductive Investment by Female Spiders : A Comparative Study (Evolution, 1999)**
+        
+* Used comparative data on male and female size and clutch size from available literature.
+* Carapace length used as a measure of size. Data from species from geographically disparate ranges was compared.
+* Fecundity is measured as clutch size because egg size - number trade-offs appear to be uncommon.
+* Autocorrelation occured mostly at the genus and the family level and was significant for size and reproductive variables.
+* Male size and Female size were significantly and positively associated.
+* Female size and Clutch size were also significantly and positively associated.
+* Male size and Clutch size were also significantly and positively associated.
+* The index of sexual dimorphism was significantly and positively related to clutch size.
+* Got RMA slope of Log Female on Log Male size to be greater than (but not significantly) one. This was not indicative that variation in the female size is the cause of the dimorphism. However, comparison of contrast scores does. (Could not make much sense of what they were saying here. What does having greater contrasts imply?)
+        (#could not understand why a relative ratio could help in larger clutch size? 
+* The female size grows for fecundity advantage and then the male size grows as correlated evolution.
+* This correlation between female size and clutch size may be different for spiders with different foraging strategies and may infact be mediated by those.
         (#Check for regression between fecundity and foraging behavior)
-    Head: Selection on Fecundity and Variation in the Degree of Sexual Size Dimorphism among Spider Species (Evolution 1995)
-        Used Evolutionary Covariance Regression to determine whether variation in the degree of sexual size dimorphism is primarily due to variation in female size or male size.
-        Used data for a number of species from a limited latitudinal range. (Spiders of Connecticut)
-        Regressed Variation in Female Size over Variation in Male Size and found that the slope is greater than one indicating the variation in female size is more than the variation in male size.
-        Contrast scores for both male and female size are positive for all families, suggesting that greater degrees of sexual size dimorphism are the result of both sexes being relatively large.
-        Females of species exhibiting greater degrees of sexual size dimorphism are generally larger than the females of the species that do not.
-        In monomorphic species, the males and the females take similar number of moults to mature, whereas in the dimorphic species, the females take more moults than the males and also have a longer intermoult period, indicating female size more crucial to sexual size dimorphism
-        Fecundity can be divided into several elements: the size of the eggs, the number of eggs laid in a clutch and the number of clutches laid by a female. Here, fecundity taken as dependent on mean egg production.
-        Relatedness between Fecundity and the Degree of Sexual Size Dimorphism was tested by the regression of the residuals of the regression of female size over male size over the maximum number of eggs in a clutch for the species. A string significant positive relationship found
-        The web-spinning spiders show the greatest increase in the egg number for a given increase in body size. This is attributed to a larger prey captures by these spiders as well as the energetically less expensive lifestyle. It is due to these reasons that the females tend to grow more larger and these species are more dimorphic.
-        The active hunters can procure relatively less food and hence cannot grow as big as the web-builders, so they lay less number of eggs, larger eggs and invest more in parental care. Hence, the degree of dimorphism in this group is less.
-        The genera in the web-builders that live in areas of low prey abundance also show lower degrees of sexual size dimorphism again limited by the female size.
+
+**Head: Selection on Fecundity and Variation in the Degree of Sexual Size Dimorphism among Spider Species (Evolution 1995)**
+
+* Used Evolutionary Covariance Regression to determine whether variation in the degree of sexual size dimorphism is primarily due to variation in female size or male size.
+* Used data for a number of species from a limited latitudinal range. (Spiders of Connecticut)
+* Regressed Variation in Female Size over Variation in Male Size and found that the slope is greater than one indicating the variation in female size is more than the variation in male size.
+* Contrast scores for both male and female size are positive for all families, suggesting that greater degrees of sexual size dimorphism are the result of both sexes being relatively large.
+* Females of species exhibiting greater degrees of sexual size dimorphism are generally larger than the females of the species that do not.
+* In monomorphic species, the males and the females take similar number of moults to mature, whereas in the dimorphic species, the females take more moults than the males and also have a longer intermoult period, indicating female size more crucial to sexual size dimorphism
+* Fecundity can be divided into several elements: the size of the eggs, the number of eggs laid in a clutch and the number of clutches laid by a female. Here, fecundity taken as dependent on mean egg production.
+* Relatedness between Fecundity and the Degree of Sexual Size Dimorphism was tested by the regression of the residuals of the regression of female size over male size over the maximum number of eggs in a clutch for the species. A string significant positive relationship found
+* The web-spinning spiders show the greatest increase in the egg number for a given increase in body size. This is attributed to a larger prey captures by these spiders as well as the energetically less expensive lifestyle. It is due to these reasons that the females tend to grow more larger and these species are more dimorphic.
+* The active hunters can procure relatively less food and hence cannot grow as big as the web-builders, so they lay less number of eggs, larger eggs and invest more in parental care. Hence, the degree of dimorphism in this group is less.
+* The genera in the web-builders that live in areas of low prey abundance also show lower degrees of sexual size dimorphism again limited by the female size.
+
+***
 
 Selection favoring large males (Elgar 1998; Christenson & Goist 1979; Vollrath 1980; Elgar & Fahey 1996; Elgar, Champion de Crespigny & Ramamurthy 2003b)
 
