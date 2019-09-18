@@ -8,7 +8,7 @@ As the spider phylogeny is complete only till the level of families, we will con
 
 If indeed our classification shows that the set of eSSD families is a subset of the S&W families, we can go ahead and formally show that in a phylogenetic context S&W hunting seems to be a pre-requisite for eSSD to evolve. Or if we find counter-examples to the claim, that should be news as well. With the family level phylogeny, we could also easily reconstruct the evolution of just the hunting strategies (S&W and A)— not sure if the spider folks have already done this, or if they even would regard S&W or A across taxa as being similar traits, but may be worth thinking about this question.
 
-
+----------------------------------------------------------------------------------------------
 
 **Some background literature to the hypothesis being tested:**
 
