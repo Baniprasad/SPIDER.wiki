@@ -3,7 +3,7 @@ For this we need two main things;
 1. Family level phylogeny of spiders
 2. Character data at family level
 
-# Getting phylogeny
+## Getting phylogeny
 We took species level spider phylogeny (write in little detail). 
 Total no of taxa present is ,,,,
 For all monophyletic family we pruned all taxa except for one which approximately has in-between branch length (not too long nor too short). That particular taxa represent the family. Then all those taxa renamed with family name.
@@ -16,6 +16,13 @@ Total no of taxa is
 Ingroup = 
 Outgroup = 
 
-# Getting character data
+## Getting character data
 After going through literatures, books, and field guides we compile a family level character data with reference, which can be found here....... 
 We classify character data into SW (Sit and Wait), Active, and in-between. 
+For a family to be categorised under Sit and Wait (SW), most species should sit in their burrows or webs and wait for their prey to fall in their trap.
+For Active hunter most of the species search for their prey. For in-between some species with in a family are SW and some are Active hunters. 
+
+## Ancestral character reconstruction 
+After getting phylogeny and character data we proceed with ancestral character reconstruction in R.
+Packages used = 
+### Procedure for ancestral reconstruction (with code and results)
