@@ -11,7 +11,7 @@ For all monophyletic families, we pruned all taxa except for one which has appro
 For non-monophyletic clade, we tried to separate as much as possible then treat the individual groups to a monophyletic clade. In some instances, we clubbed 2 families (or part) and they are represented by one taxon with in-between branch length. In 2 instances we clubbed 3 or more than 3  families as separating them into individual groups separates family into multiple parts that are not much distance apart. 
 There are few cases in which specific families separate by a large no of taxa, in that case, we represent them as part1, part2, etc (eg. Austrochilidae-part1, Austrochilidae-part2).
 All the taxa renamed with a family name (in case of multiple families represented by one taxon they are represented by combination of families (eg. "Nemesiidae+Microstigmatidae+Cyrtaucheniidae(part2)").
-Resultant phylogeny is [here](https://drive.google.com/file/d/1C2d48uL9_gEvxYRJ79DPctGyC0Hsk3W1/view?usp=sharing)
+Resultant phylogeny is [here](https://drive.google.com/file/d/1C2d48uL9_gEvxYRJ79DPctGyC0Hsk3W1/view?usp=sharing).
 
 Total no of taxa present = 125 
 Ingroup = 118 (it does not refer to 118 spider families as 2 individual taxa can have same family with part1 and part2, and in some case one taxon can represent multiple families or parts of families)
