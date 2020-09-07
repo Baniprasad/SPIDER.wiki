@@ -19,16 +19,17 @@ Outgroup = 7
 Phylogeny is converted into .tree format in R.
 
 ## Getting character data
-After going through the literature, books, and field guides we compile family level character data, which can be found [here](https://docs.google.com/spreadsheets/d/1zKwYy2ahH8krlv3wipxssD6W-pUGPq4LFH-YeCRShFY/edit?usp=sharing)
+After going through the literature, books, and field guides we compile family level character data, which can be found [here](https://docs.google.com/spreadsheets/d/1zKwYy2ahH8krlv3wipxssD6W-pUGPq4LFH-YeCRShFY/edit?usp=sharing).
 We classify character data into SW (Sit and Wait), Active, and in-between. 
 For a family to be categorized under Sit and Wait (SW), most species should sit in their burrows or webs and wait for their prey to fall in their trap.
 For Active hunters, most of the species search for their prey. For in-between some species within a family are SW and some are Active hunters.
 
-## Ancestral character reconstruction (for 3 discrete state i.e., SW, Active, and Both)
+## Ancestral character reconstruction 
 From family-level phylogeny, all outgroups and 2 ingroups ("Megadictynidae" and "Penestomidae") are removed as we didn't have much information about their hunting strategy at the family level.
 Then it is converted to an ultrametric phylogeny using 'force.ultrametric' function with the 'extend' method.
 After getting phylogeny and character data we proceed with ancestral character reconstruction in R.
-### Procedure for ancestral reconstruction (using 'ace' function)
+
+### Procedure for ancestral reconstruction (for 3 discrete state i.e., SW, Active, and Both) (using 'ace' function)
 Phylogeny imported using 'read.tree' function. Then character data imported with 'read.csv' function.
 For ancestral state reconstruction we used 'ace' function. 'ace' only performs ML method of reconstruction for discrete character states. We used 'ER', 'ARD', and 'SYM' model in 'ace' function for reconstruction.
 ER or equal rates model offers 1-parameter.
