@@ -29,7 +29,7 @@ From family-level phylogeny, all outgroups and 2 ingroups ("Megadictynidae" and 
 Then it is converted to an ultrametric phylogeny using 'force.ultrametric' function with the 'extend' method.
 After getting phylogeny and character data we proceed with ancestral character reconstruction in R.
 
-### Procedure for ancestral reconstruction (for 3 discrete state i.e., SW, Active, and Both) (using 'ace' function)
+### Procedure for ancestral reconstruction for 3 discrete state i.e., SW, Active, and Both (using 'ace' function)
 Phylogeny imported using 'read.tree' function. Then character data imported with 'read.csv' function.
 For ancestral state reconstruction we used 'ace' function. 'ace' only performs ML method of reconstruction for discrete character states. We used 'ER', 'ARD', and 'SYM' model in 'ace' function for reconstruction.
 ER or equal rates model offers 1-parameter.
@@ -42,7 +42,7 @@ After that, we used 'lambda' and 'delta' transform on ‘ARD’ model in the ML 
 We got lambda value 1. So we infer that hunting strategy posses a strong phylogenetic signal, spiders with similar hunting strategies are related.
 We got delta ~0.3. From this, we infer that recent evolution has been relatively slow in case of hunting strategy in spiders.
 
-## Ancestral character reconstruction (for polymorphic state) (using 'fitpolyMk' function)
+### Procedure for ancestral reconstruction for polymorphic state) (using 'fitpolyMk' function)
 Here we rename character data as S (for Sit and Wait), A (for Active), and S+A (for both).
 Here there is no transition from A to S or S to A. For that transition to take place it must pass through S+A.
 For comparison of different models, we used 'fitDiscete' function and compare log-likelihood and AICC. 
