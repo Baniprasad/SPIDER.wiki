@@ -19,7 +19,7 @@ Ingroup =
 Outgroup = 
 
 Phylogeny is converted into .tree format in R.
-
+final phylogeny converted to 'ultrametric' using 'force.ultrametric' function with 'extend' method.
 ## Getting character data
 After going through literature, books, and field guides we compile a family level character data with reference, which can be found here....... 
 We classify character data into SW (Sit and Wait), Active, and in-between. 
@@ -35,11 +35,15 @@ ER or
 ARD or 
 SYM or 
 
-After geting results we compared different models (ER, ARD, and SYM) using 'fitDiscrete' function. 
+After getting results we compared different models (ER, ARD, and SYM) using the 'fitDiscrete' function. 
 We collected logLikelihood, AIC,...........
 
-After selecting our prefered model in ML we used 'lambda', 'delta',..................transformation method for .... model in ML.
-After geting results we infered that ............ from 'lambda', and ............... from 'delta'. We didn't go for 'kappa' because ...........
+After selecting our preferred model in ML we used 'lambda', 'delta',..................transformation method for .... model in ML.
+After getting results we inferred that ............ from 'lambda', and ............... from 'delta'. We didn't go for 'kappa' model because ...........
 
 ## Ancestral character reconstruction (for polymorphic state)
-Packages used:
+Here we rename character data as S (for Sit and Wait), A (for Active), and S+A (for both).
+Here there is no transition from A to S or S to A. For that transition to take place it must pass through S+A or A+S.
+For comparision of different model we used fitDiscete function and compare log-likelihood and aic weight. 
+Model which shows higher log-likelihood, lower aicc and higher 'aic.w', we selecelt that model and proceed with same model.
+
