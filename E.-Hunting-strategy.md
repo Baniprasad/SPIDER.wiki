@@ -24,7 +24,7 @@ We classify character data into SW (Sit and Wait), Active, and in-between.
 For a family to be categorized under Sit and Wait (SW), most species should sit in their burrows or webs and wait for their prey to fall in their trap.
 For Active hunters, most of the species search for their prey. For in-between some species within a family are SW and some are Active hunters.
 
-## Ancestral character reconstruction 
+## Ancestral character state reconstruction 
 From family-level phylogeny, all outgroups and 2 ingroups ("Megadictynidae" and "Penestomidae") are removed as we didn't have much information about their hunting strategy at the family level.
 Then it is converted to an ultrametric phylogeny using 'force.ultrametric' function with the 'extend' method.
 After getting phylogeny and character data we proceed with ancestral character reconstruction in R.
@@ -42,7 +42,7 @@ After that, we used 'lambda' and 'delta' transform on ‘ARD’ model in the ML 
 We got lambda value 1. So we infer that hunting strategy posses a strong phylogenetic signal, spiders with similar hunting strategies are related.
 We got delta ~0.3. From this, we infer that recent evolution has been relatively slow in case of hunting strategy in spiders.
 
-### Procedure for ancestral reconstruction for polymorphic state) (using 'fitpolyMk' function)
+### Procedure for ancestral reconstruction for polymorphic state (using 'fitpolyMk' function)
 Here we rename character data as S (for Sit and Wait), A (for Active), and S+A (for both).
 Here there is no transition from A to S or S to A. For that transition to take place it must pass through S+A.
 For comparison of different models, we used 'fitDiscete' function and compare log-likelihood and AICC. 
