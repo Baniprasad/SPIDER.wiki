@@ -13,9 +13,7 @@ There are few cases in which specific families separate by a large no of taxa, i
 All the taxa renamed with a family name (in case of multiple families represented by one taxon they are represented by combination of families (eg. "Nemesiidae+Microstigmatidae+Cyrtaucheniidae(part2)").
 Resultant phylogeny is [here](https://drive.google.com/file/d/1C2d48uL9_gEvxYRJ79DPctGyC0Hsk3W1/view?usp=sharing).
 
-Total no of taxa present = 125 
-Ingroup = 118 (it does not refer to 118 spider families as 2 individual taxa can have same family with part1 and part2, and in some case one taxon can represent multiple families or parts of families)
-Outgroup = 7
+Total no of taxa present = 125 (Ingroup = 118 (it does not refer to 118 spider families as 2 individual taxa can have same family with part1 and part2, and in some case one taxon can represent multiple families or parts of families), Outgroup = 7).
 Phylogeny is converted into .tree format in R.
 
 ## Getting character data
