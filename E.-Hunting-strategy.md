@@ -31,11 +31,11 @@ After getting phylogeny and character data we proceed with ancestral character r
 Phylogeny imported using 'read.tree' function. Then character data imported with 'read.csv' function.
 For ancestral state reconstruction we used 'ace' function. 'ace' only performs ML method of reconstruction for discrete character states. We used 'ER', 'ARD', and 'SYM' model in 'ace' function for reconstruction.
 ER or equal rates model offers 1-parameter.
-SYM or symmetric model offers 2-parameters, forward and reverse transition between states are equal.
+SYM or symmetric model offers 2-parameters, forward, and reverse transition between states are equal.
 ARD or all rates different offers multiple parameters, all transitions may have different values. 
 
 After getting results we compared different models (ER, ARD, and SYM) using the 'fitDiscrete' function based on log-Likelihood, AICC. 
-From this analysis, we observed ‘ARD’ model shows higher log-likelihood, lower AICC and higher 'aic.w', so we proceed with the ‘ARD’ model.
+From this analysis, we observed ‘ARD’ model shows higher log-likelihood, lower AICC, and higher 'aic.w', so we proceed with the ‘ARD’ model.
 After that, we used 'lambda' and 'delta' transform on ‘ARD’ model in the ML method.
 We got lambda value 1. So we infer that hunting strategy posses a strong phylogenetic signal, spiders with similar hunting strategies are related.
 We got delta ~0.3. From this, we infer that recent evolution has been relatively slow in case of hunting strategy in spiders.
@@ -45,3 +45,13 @@ Here we rename character data as S (for Sit and Wait), A (for Active), and S+A (
 Here there is no transition from A to S or S to A. For that transition to take place it must pass through S+A.
 For comparison of different models, we used 'fitDiscete' function and compare log-likelihood and AICC. 
 ‘ARD’ Model shows higher log-likelihood, lower AICC and higher 'aic.w', so we proceed with the ‘ARD’ model.
+
+## Ancestral character state reconstruction with 'ARD' model (ML method) using 'ace' function with
+### ignoring all tips which represent more than 1 family (here #8)
+From 'spider_phylo_ag.tree', all taxa with more than 1 family pruned and the resulting phylogeny is [here](error).
+Same taxa also removed from the character file and ancestral character state reconstruction performed using 'ace' function for 'ARD' model.
+Then applied 'lambda' and 'delta' transform using 'fitDiscrete' function to check the phylogenetic signal.
+### ignoring all tips with 'both' character (here #8)
+From 'spider_phylo_ag.tree', all taxa with character value 'both' pruned and the resulting phylogeny is [here](error).
+Same taxa also removed from the character file and ancestral character state reconstruction performed using 'ace' function for 'ARD' model.
+Then applied 'lambda' and 'delta' transform using 'fitDiscrete' function to check the phylogenetic signal.
