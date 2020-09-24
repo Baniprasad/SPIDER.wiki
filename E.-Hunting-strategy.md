@@ -47,11 +47,11 @@ For comparison of different models, we used 'fitDiscete' function and compare lo
 ‘ARD’ Model shows higher log-likelihood, lower AICC and higher 'aic.w', so we proceed with the ‘ARD’ model.
 
 ## Ancestral character state reconstruction with 'ARD' model (ML method) using 'ace' function with
-### ignoring all tips which represent more than 1 family (here #8)
-From 'spider_phylo_ag.tree', all taxa with more than 1 family pruned and the resulting phylogeny is [here](error).
+### Ignoring all tips which represent more than 1 family (here #8)
+From 'spider_phylo_ag.tree', all taxa with more than 1 family pruned and the resulting phylogeny is [here]().
 Same taxa also removed from the character file and ancestral character state reconstruction performed using 'ace' function for 'ARD' model.
 Then applied 'lambda' and 'delta' transform using 'fitDiscrete' function to check the phylogenetic signal.
-### ignoring all tips with 'both' character (here #8)
-From 'spider_phylo_ag.tree', all taxa with character value 'both' pruned and the resulting phylogeny is [here](error).
+### Ignoring all tips with 'both' character (here #8)
+From 'spider_phylo_ag.tree', all taxa with character value 'both' pruned and the resulting phylogeny is [here]().
 Same taxa also removed from the character file and ancestral character state reconstruction performed using 'ace' function for 'ARD' model.
 Then applied 'lambda' and 'delta' transform using 'fitDiscrete' function to check the phylogenetic signal.
